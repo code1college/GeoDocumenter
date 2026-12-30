@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>GeoDocumenter</title>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="main.js"></script>
+    </head>
+    <body onload="main()">
+        <header>
+            <h1>GeoDocumenter</h1>
+            <p>A hikers best friend</p>
+            <button onclick="changeTheme()" id="changeColors" class="read">Theme: Dark</button>
+        </header>
+        <main>
+            <section id="camera">
+                <h2>Picture Capturing</h2>
+                <video></video>
+                <button onclick="startVideo()" class="add">Stream Video</button>
+                <p id="videoStatus"></p>
+                <br>
+                <button onclick="snapPhoto()" class="add">Snap</button>
+                <button onclick="deletePhoto()" class="remove">Delete</button>
+                <button onclick="deleteSessionPhoto()" class="remove">Delete Now</button>
+                <br>
+                <br>
+                <canvas id="myCanvas" width="500px" height="400px"></canvas>
+                <br>
+                <br>
+                <img src="" id="myPic" width="100%" height="300px">
+            </section>
+            <section id="data">
+                <h2>Details</h2>
+                <div id="data-container">
+                    <h2></h2>
+                    <textarea placeholder="This image was taken in London..." id="myTextArea"></textarea>
+                    <br>
+                    <br>
+                    <input type="datetime-local" id="dateInput">
+                    <br>
+                    <br>
+                    <button class="add" onclick="saveText()">Save</button>
+                    <button class="remove" onclick="deleteText()">Delete</button>
+                    <button class="read" onclick="readText()">Read</button>
+                </div>
+            </section>
+            <section id="location">
+                <h2>GPS</h2>
+                <div id="location-container">
+                    <h3>Location</h3>
+                    <h3 id="locationOutput"></h3>
+                    <p id="locationStatus"></p>
+                    <button class="add" onclick="getLocation()">Get Location</button>
+                    <button class="add" onclick="saveLocation()">Save</button>
+                    <button class="remove" onclick="deleteLocation()">Delete</button>
+                    <button class="remove" onclick="stopLocationWatching()">Stop</button>
+                </div>
+            </section>
+            <section id="gps">
+                <h2>Distance Calculation</h2>
+                <p>Using the simplified <a href="https://en.wikipedia.org/wiki/Haversine_formula" id="formula" target="_blank">Haversine Formula</a></p>
+                <div id="gps-container">
+                    <h3 id="distanceOutput"></h3>
+                    <h4>Position 1</h4>
+                    <label>Latitude 1: </label>
+                    <br>
+                    <input type="text" placeholder="latitude 1" id="lat1">
+                    <br>
+                    <label>Longitude 1: </label>
+                    <br>
+                    <input type="text" placeholder="longitude 1" id="lon1">
+                    <br>
+                    <h4>Position 2</h4>
+                    <label>Latitude 2: </label>
+                    <br>
+                    <input type="text" placeholder="latitude 2" id="lat2">
+                    <br>
+                    <label>Longitude 2: </label>
+                    <br>
+                    <input type="text" placeholder="longitude 2" id="lon2">
+                    <br>
+                    <br>
+                    <button onclick="getDistance()" class="add">Compute</button>
+                    <button onclick="distanceMiles()" class="add">Miles</button>
+                    <button onclick="distanceKilo()" class="add">Kilometers</button>
+                    <br>
+                    <br>
+                    <button onclick="saveDistance()" class="add">Save</button>
+                    <button onclick="deleteDistance()" class="remove">Remove</button>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

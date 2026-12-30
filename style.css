@@ -1,0 +1,92 @@
+body {
+    text-align: center;
+    font-family: Verdana;
+    background-color: midnightblue;
+    color: white;
+    overflow-x: hidden;
+}
+
+video {
+    border: 5px solid black;
+    width: 100%;
+    height: 80%;
+}
+
+canvas {
+    width: 100%;
+    height: 80%;
+    border: 5px solid black;
+}
+
+#myPic {
+    border: 5px solid black;
+    width: 100%;
+    height: 80%;
+}
+
+button {
+    height: 45px;
+    border: 2px solid black;
+    font-size: medium;
+    color: white;
+}
+
+button:active {
+    transform: translateY(5px);
+}
+
+.add {
+    background-color: green;
+}
+
+.remove {
+    background-color: red;
+}
+
+#data-container {
+    border: 5px solid black;
+    padding-bottom: 8px;
+}
+
+#location-container {
+    border: 5px solid black;
+    padding: 10px;
+}
+
+.read {
+    background-color:cornflowerblue;
+}
+
+textarea {
+    
+    resize: both;
+}
+
+#gps-container, #input-container {
+    border: 5px solid black;
+    padding: 10px;
+}
+
+#input-container {
+    display: flex;
+    justify-content: space-between;
+}
+#lat1, #lat2, #lon1, #lon2 {
+    border: 3px solid black;
+}
+
+#formula {
+    text-decoration: none;
+}
+
+#formula:visited {
+    color: rgb(173, 177, 230);
+}
+
+#formula:hover {
+    color:lightgray;
+}
+
+#changeColors {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
